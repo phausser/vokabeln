@@ -14,6 +14,7 @@ let currentCards = [];
 let startX = 0;
 let currentX = 0;
 let isDragging = false;
+let isTransitioning = false;
 
 const app = document.getElementById('app');
 const deckCount = document.getElementById('deck-count');
@@ -72,6 +73,7 @@ function loadNextCard() {
     currentCards[0].remove();
     currentCards.shift();
     deck.shift();
+    isTransitioning = false;
 
     if (deck.length === 0) {
         alert('Alle Vokabeln gemeistert!');
@@ -111,6 +113,8 @@ function loadNextCard() {
 }
 
 function dragStart(e) {
+    if (isTransitioning || isDragging || currentCards.length === 0) return;
+    currentX = 0;
     if (e.type === 'touchstart') {
         startX = e.touches[0].clientX;
     } else {
@@ -148,6 +152,7 @@ function dragEnd() {
     const threshold = 100;
 
     if (Math.abs(currentX) > threshold) {
+        isTransitioning = true;
         if (currentX > 0) {
             currentCards[0].classList.add('swipe-right');
             const item = getCurrentItem();

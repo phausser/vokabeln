@@ -110,8 +110,7 @@ const vocabulary = [
     "ce sont", "das sind",
     "une réponse", "eine Antwort",
     "Coucou!", "Kuckuck!; Hallo!",
-*/
-   
+
     // Unité 2
     "une activité", "eine Freizeitbeschäftigung / eine Aktivität",
     "aimer", "jdn./etw. lieben / mögen",
@@ -184,4 +183,24 @@ const vocabulary = [
     "un stylo", "ein Füller; ein Kuli",
     "un sac", "eine Tasche",
     "un cahier", "ein Heft",
+    */
+
+    "retrouver qn/qc", "jdn. treffen; etw. wiederfinden",
+    "autre", "anderer / andere / anderes",
+    "une idée", "eine Idee",
+    "comme", "wie; als",
+    "Je ne sais pas", "Ich weiß (es) nicht",
+    "arriver", "(an)kommen",
+    "un professeur/une professeure", "ein Lehrer/eine Lehrerin",
+    "un club", "ein Klub; eine AG (in der Schule)",
+    "une scène", "eine Szene; eine Bühne",
+    "préparer qc", "etw. vorbereiten",
+    "une pièce", "ein (Theater-)Stück",
+    "une BD", "ein Comic (Abkürzung für bande dessinée)",
+    "Qu'est-ce que tu fais?", "Was machst du?",
+    "Je suis désolé/désolée", "Es tut mir leid",
+    "trop", "zu viel; zu sehr",
+    "trop tard", "zu spät",
+    "Que fait...?", "Was macht...?",
+    "Pourquoi pas", "Warum nicht?",
 ]
